@@ -1,0 +1,6 @@
+aigen_venv/
+__pycache__/
+.env
+logs/
+gen-lang-client-0110903010-9d3a997be235.json
+Test/
